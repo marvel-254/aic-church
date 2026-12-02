@@ -3,7 +3,7 @@
 import { execSync } from 'child_process';
 import { writeFileSync, mkdirSync, existsSync } from 'fs';
 
-const STITCH_API_KEY = process.env.STITCH_API_KEY || "REDACTED";
+const STITCH_API_KEY = process.env.STITCH_API_KEY;
 const PROJECT_ID = "11688645406931094357";
 const SCREEN_DIR = "omix/screens";
 
@@ -79,6 +79,10 @@ async function pullScreen(screenId, index) {
 }
 
 async function main() {
+  if (!STITCH_API_KEY) {
+    throw new Error("Set STITCH_API_KEY before running this script.");
+  }
+
   console.log("🏛️  AIC Church App - Pulling Prototype from Stitch");
   console.log("=".repeat(60));
   console.log(`Project ID: ${PROJECT_ID}`);

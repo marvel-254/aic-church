@@ -1,5 +1,5 @@
 #!/bin/bash
-export STITCH_API_KEY="REDACTED"
+: "${STITCH_API_KEY:?Set STITCH_API_KEY before running this script}"
 
 # All screen IDs from the AIC project
 SCREENS=(
