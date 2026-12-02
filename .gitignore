@@ -1,4 +1,6 @@
 node_modules/
 .next/
 .cloudflare.env
+.env
 .env*.local
+firebase-debug.log
