@@ -1,20 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { AppShell } from "@/components/shell/AppShell";
 import { PWAInstallProvider } from "@/components/pwa/PWAInstallProvider";
 import { InstallBanner } from "@/components/pwa/InstallBanner";
 
-const display = Fraunces({
-  subsets: ["latin"],
+const display = localFont({
+  src: "../../public/fonts/fraunces-variable-latin.woff2",
   variable: "--font-display",
   display: "swap",
+  weight: "400 700",
 });
 
-const body = Plus_Jakarta_Sans({
-  subsets: ["latin"],
+const body = localFont({
+  src: "../../public/fonts/plus-jakarta-sans-variable-latin.woff2",
   variable: "--font-body",
   display: "swap",
+  weight: "200 800",
 });
 
 export const metadata: Metadata = {

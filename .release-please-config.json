@@ -1,0 +1,13 @@
+{
+  "packages": {
+    "mobile": {
+      "release-type": "dart"
+    }
+  },
+  "changelog-sections": [
+    { "type": "feat", "section": "Features" },
+    { "type": "fix", "section": "Fixes" },
+    { "type": "perf", "section": "Performance" },
+    { "type": "revert", "section": "Reverts" }
+  ]
+}
